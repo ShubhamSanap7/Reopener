@@ -1,0 +1,5 @@
+*.bat text eol=crlf
+*.cs text eol=crlf
+*.md text eol=lf
+*.gitignore text eol=lf
+* text=auto

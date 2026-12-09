@@ -1,0 +1,15 @@
+# Build output
+/bin/
+/obj/
+
+# Generated sessions can contain private URLs, paths, and saved documents
+/sessions/*
+!/sessions/.gitkeep
+
+# Local editor and operating-system files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
